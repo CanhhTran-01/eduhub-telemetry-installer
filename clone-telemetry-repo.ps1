@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 
 function Select-Drive {
     $drives = @(Get-PSDrive -PSProvider FileSystem | Sort-Object Name)
